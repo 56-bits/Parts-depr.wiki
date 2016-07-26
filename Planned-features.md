@@ -1,9 +1,9 @@
 ## A list of planned features
 
 ### Definitely
--enter able structures  
--dialog  
--changeing clothes  
+- enter able structures  
+- dialog  
+- changeing clothes  
 ### Dicey
 -likeablity  
 -quests  
