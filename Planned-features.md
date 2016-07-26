@@ -1,6 +1,6 @@
 ## A list of planned features
 
-### Definatley
+### Definitely
 
 
 ### Dicey
