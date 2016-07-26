@@ -1,20 +1,23 @@
 ## A list of planned features
 
 ### Definitely
-- enter able structures  
-- dialog  
-- changeing clothes  
+- enter able structures
+- dialog
+- changing clothes  
+
 ### Dicey
--likeablity  
--quests  
-### Prolly not
--terrain deformation  
--global warming m8    
--specail talents
--routine  
--disease and viruses  
+- likeability
+- quests  
+
+### Probably not
+- terrain deformation
+- global warming m8  
+- special talents
+- routine
+- disease and viruses  
+
 ### Random ideas
--detachable body parts >:)  
--spready fire  
--powerful weather  
+- detachable body parts >:)
+- spreadable fire
+- powerful weather
 
